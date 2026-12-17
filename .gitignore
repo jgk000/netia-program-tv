@@ -1,0 +1,7 @@
+.idea/
+.venv/
+__pycache__/
+.env
+.env.*
+/_site/
+/program_tv.html
