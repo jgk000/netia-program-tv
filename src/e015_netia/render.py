@@ -118,7 +118,7 @@ def render_program(program: Program, *, archive: bool = False) -> str:
     badges = []
     if program.live:
         badges.append('<span class="badge live">na żywo</span>')
-    if program.catch_up:
+    if archive and program.catch_up:
         badges.append('<span class="badge catchup">catch-up</span>')
     badges.append(f'<span class="badge duration">{minutes} min</span>')
 
