@@ -1,0 +1,43 @@
+name: Diagnose Netia channel list
+
+on: workflow_dispatch
+
+permissions:
+  contents: read
+
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v7
+        with:
+          python-version: "3.14"
+      - name: Compare catalog and package filters
+        shell: bash
+        run: |
+          set -o pipefail
+          uv run --locked python - <<'PY' | tee -a "$GITHUB_STEP_SUMMARY"
+          from e015_netia.netia import NetiaClient, PACKAGE_SETS
+
+          client = NetiaClient()
+          client.connect()
+          rows = client.all_channels()
+          tv = [row for row in rows if row.get("mediaType") == "tv"]
+          published = [row for row in tv if row.get("published") is True]
+          packages = PACKAGE_SETS["pelny"]
+          matched = {
+              str(row["id"]) for row in published
+              if row.get("id") and any(client.channel_in_package(row, p) for p in packages)
+          }
+          print(f"- Catalog rows: {len(rows)}")
+          print(f"- TV rows: {len(tv)}")
+          print(f"- Published TV rows: {len(published)}")
+          print(f"- Published TV rows with grantExpression: {sum(bool(r.get('grantExpression')) for r in published)}")
+          for package in packages:
+              print(f"- {package}: {sum(client.channel_in_package(r, package) for r in published)}")
+          print(f"- Unique IDs matching full package: {len(matched)}")
+          PY
