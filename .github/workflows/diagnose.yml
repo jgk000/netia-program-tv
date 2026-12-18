@@ -40,4 +40,28 @@ jobs:
           for package in packages:
               print(f"- {package}: {sum(client.channel_in_package(r, package) for r in published)}")
           print(f"- Unique IDs matching full package: {len(matched)}")
+          print(f"- Returned titles: {[r.get('title') for r in rows]}")
+
+          page = client.rpc("navigation", "getTvChannels", {"offset": 0, "limit": 200, "filters": []})
+          print(f"- getTvChannels total field: {page.get('total')}; keys: {sorted(page)}")
+
+          for cid, name in [("1445662", "Polsat"), ("1507776", "Wydarzenia 24"), ("1565219", "TVP1")]:
+              try:
+                  epg = client.channel_program(cid, "2026-12-18")
+                  print(f"- EPG {name}: {len(epg)} programmes, catchUp={sum(p.catch_up for p in epg)}")
+              except Exception as exc:
+                  print(f"- EPG {name}: ERROR {exc}")
+
+          try:
+              packet = client.rpc("navigation", "getPacketContent", {"packetCode": "cp_l", "filters": [{"type": "media_type", "value": "tv"}], "offset": 0, "limit": 200})
+              items = packet.get("results") or []
+              print(f"- getPacketContent cp_l: {len(items)} (total {packet.get('total')})")
+          except Exception as exc:
+              print(f"- getPacketContent cp_l: ERROR {exc}")
+
+          for method in ("getGeolocation", "checkGeolocation"):
+              try:
+                  print(f"- system.{method}: {client.rpc('system', method, {})}")
+              except Exception as exc:
+                  print(f"- system.{method}: ERROR {exc}")
           PY
