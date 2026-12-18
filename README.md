@@ -30,6 +30,8 @@ python generate_program.py --data 2026-12-17
 - `--zakres katalog`: używa wyłącznie kanałów widocznych w samym `Katalogu L` Netia GO.
 - `--data RRRR-MM-DD`: zmienia dzień bazowy zestawienia; drugi dzień to kolejna doba, a zakładki archiwalne obejmują siedem dni wstecz.
 - `--workers`: liczba równoległych pobrań ramówki. API wymaga osobnego zapytania dla każdego kanału i dnia.
+- `--kanaly PLIK` (domyślnie `channels.json`): migawka listy kanałów. Gdy API zwróci pełną listę, plik jest aktualizowany; gdy zwróci listę wyraźnie krótszą (poniżej 80% migawki), generator używa migawki.
+- `--min-kanalow N` (domyślnie 50): poniżej tej liczby kanałów generator kończy się błędem, więc niepełna strona nie zostanie opublikowana.
 
 Wygenerowany HTML zawiera zakładki `Dziś`/`Jutro` oraz siedem zakładek archiwalnych z poprzednich dni, wyszukiwarkę, podział na kanały, grupy tematyczne (sport, wiadomości, filmy i seriale, dzieci, dokument, lifestyle, muzykę itd.) oraz filtr pory dnia: cały dzień, rano 06:00–12:00, popołudnie 12:00–18:00, wieczór 18:00–24:00 i noc 00:00–06:00. Kliknięcie nazwy kanału otwiera go w nowej karcie Netia GO z włączonym `autoplay`.
 
@@ -45,6 +47,8 @@ Repozytorium zawiera workflow `.github/workflows/pages.yml` (`Publish TV guide`)
 - Adres strony jest pokazywany przez krok wdrożenia (deployment) w przebiegu workflow.
 - Workflow jest też zaplanowany na **04:17 według strefy Europe/Warsaw**. GitHub może opóźniać zaplanowane uruchomienia, a harmonogram jest wyłączany po 60 dniach braku aktywności w repozytorium.
 - Generator zapisuje wynik jako `_site/index.html`, który trafia na Pages bez commitowania pliku HTML do repozytorium (`program_tv.html` jest w `.gitignore`).
+- Z serwerów GitHuba API Netia GO zwraca tylko kilka kanałów na liście, choć ramówki pozostałych kanałów są dostępne. Dlatego workflow korzysta z migawki `channels.json` zapisanej w repozytorium. Po zmianach w ofercie Netii uruchom generator lokalnie i wypchnij zaktualizowany `channels.json`.
+- Workflow `Diagnose Netia channel list` (uruchamiany ręcznie) pokazuje, co API zwraca z chmury, bez publikowania strony.
 
 ## Uwagi
 

@@ -9,6 +9,7 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import dataclass
 from datetime import datetime
+from pathlib import Path
 from typing import Any
 from zoneinfo import ZoneInfo
 
@@ -32,6 +33,58 @@ PACKAGE_LABELS = {
 
 class NetiaApiError(RuntimeError):
     pass
+
+
+def channel_to_snapshot(channel: Channel) -> dict[str, Any]:
+    return {
+        "id": channel.id,
+        "title": channel.title,
+        "genres": list(channel.genres),
+        "logo": channel.logo,
+    }
+
+
+def channel_from_snapshot(row: dict[str, Any]) -> Channel:
+    return Channel(
+        id=str(row["id"]),
+        title=str(row["title"]),
+        genres=tuple(str(genre) for genre in row.get("genres") or []),
+        logo=row.get("logo"),
+        raw=row,
+    )
+
+
+def load_channel_snapshot(path: Path) -> dict[str, list[Channel]]:
+    if not path.exists():
+        return {}
+    data = json.loads(path.read_text(encoding="utf-8"))
+    return {
+        scope: [channel_from_snapshot(row) for row in rows]
+        for scope, rows in (data.get("scopes") or {}).items()
+    }
+
+
+def save_channel_snapshot(path: Path, scopes: dict[str, list[Channel]]) -> bool:
+    content = json.dumps(
+        {
+            "scopes": {
+                scope: [channel_to_snapshot(channel) for channel in channels]
+                for scope, channels in scopes.items()
+            }
+        },
+        ensure_ascii=False,
+        indent=1,
+    ) + "\n"
+    if path.exists() and path.read_text(encoding="utf-8") == content:
+        return False
+    path.write_text(content, encoding="utf-8", newline="\n")
+    return True
+
+
+def merge_channels(snapshot: list[Channel], live: list[Channel]) -> list[Channel]:
+    live_by_id = {channel.id: channel for channel in live}
+    merged = [live_by_id.pop(channel.id, channel) for channel in snapshot]
+    return merged + list(live_by_id.values())
 
 
 @dataclass(frozen=True)
@@ -183,11 +236,13 @@ class NetiaClient:
         tags = cls._grant_tags(raw)
         return f"sub_base:{package}" in tags or f"pos:multiple_packet:{package}" in tags
 
-    def channels_for_scope(self, scope: str) -> list[Channel]:
+    def channels_for_scope(
+        self, scope: str, rows: list[dict[str, Any]] | None = None
+    ) -> list[Channel]:
         packages = PACKAGE_SETS[scope]
         result: list[Channel] = []
         seen: set[str] = set()
-        for raw in self.all_channels():
+        for raw in self.all_channels() if rows is None else rows:
             if raw.get("mediaType") != "tv" or raw.get("published") is not True:
                 continue
             if not any(self.channel_in_package(raw, package) for package in packages):
@@ -197,6 +252,10 @@ class NetiaClient:
                 seen.add(channel.id)
                 result.append(channel)
         return result
+
+    def channels_by_scope(self) -> dict[str, list[Channel]]:
+        rows = self.all_channels()
+        return {scope: self.channels_for_scope(scope, rows) for scope in PACKAGE_SETS}
 
     @staticmethod
     def parse_program(raw: dict[str, Any]) -> Program | None:

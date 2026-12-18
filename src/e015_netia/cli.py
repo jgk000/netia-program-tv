@@ -5,7 +5,15 @@ import sys
 from datetime import datetime, timedelta
 from pathlib import Path
 
-from .netia import NetiaApiError, NetiaClient, PACKAGE_LABELS, WARSAW
+from .netia import (
+    PACKAGE_LABELS,
+    WARSAW,
+    NetiaApiError,
+    NetiaClient,
+    load_channel_snapshot,
+    merge_channels,
+    save_channel_snapshot,
+)
 from .render import render_html
 
 
@@ -45,6 +53,17 @@ def build_parser() -> argparse.ArgumentParser:
         default=30,
         help="limit czasu pojedynczego żądania HTTP w sekundach (domyślnie: 30)",
     )
+    parser.add_argument(
+        "--kanaly",
+        default="channels.json",
+        help="migawka listy kanałów używana, gdy API zwróci niepełną listę (domyślnie: channels.json)",
+    )
+    parser.add_argument(
+        "--min-kanalow",
+        type=int,
+        default=50,
+        help="minimalna liczba kanałów; poniżej generator kończy się błędem (domyślnie: 50)",
+    )
     return parser
 
 
@@ -73,9 +92,26 @@ def main(argv: list[str] | None = None) -> int:
         print("Pobieram informacje o pakiecie L…")
         package_info = client.package_info("cp_l")
         print(f"Pobieram listę kanałów ({PACKAGE_LABELS[args.zakres]})…")
-        channels = client.channels_for_scope(args.zakres)
-        if not channels:
-            raise NetiaApiError("API nie zwróciło żadnych kanałów dla wybranego zakresu")
+        live_scopes = client.channels_by_scope()
+        snapshot_path = Path(args.kanaly)
+        snapshot = load_channel_snapshot(snapshot_path)
+        live = live_scopes[args.zakres]
+        cached = snapshot.get(args.zakres) or []
+        if len(live) >= max(args.min_kanalow, int(len(cached) * 0.8)):
+            channels = live
+            if save_channel_snapshot(snapshot_path, live_scopes):
+                print(f"Zaktualizowano migawkę listy kanałów: {snapshot_path}")
+        else:
+            channels = merge_channels(cached, live)
+            print(
+                f"Uwaga: API zwróciło tylko {len(live)} kanałów; "
+                f"używam migawki {snapshot_path} ({len(channels)} kanałów)."
+            )
+        if len(channels) < args.min_kanalow:
+            raise NetiaApiError(
+                f"za mało kanałów ({len(channels)} < {args.min_kanalow}); "
+                f"uruchom generator lokalnie, aby odświeżyć {snapshot_path}"
+            )
 
         request_count = len(channels) * len(days)
         print(

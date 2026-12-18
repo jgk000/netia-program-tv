@@ -1,0 +1,2138 @@
+{
+ "scopes": {
+  "pelny": [
+   {
+    "id": "1445662",
+    "title": "Polsat",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/hc/hct6189rze515yd6cssw6j16p92dihaz.png"
+   },
+   {
+    "id": "1443260",
+    "title": "TV4",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/k9/k9wbdea5gqzpa7vx14nhf4idrh2ej4ya.png"
+   },
+   {
+    "id": "1565219",
+    "title": "TVP1",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/1b/1be92vxcyeggdubw6sang3cvptofkw7d.png"
+   },
+   {
+    "id": "1565225",
+    "title": "TVP2",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/zc/zck2jg6xu2kt2apcugcg1dnu4i24jyj3.png"
+   },
+   {
+    "id": "1565226",
+    "title": "TVP3 Warszawa",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/tb/tb33qbeip6ain9nn2cwjfg7sr44k1ni2.png"
+   },
+   {
+    "id": "1553459",
+    "title": "TVN",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/3u/3u2dsk1d1jctd7esp3i5w8neudp4wsca.png"
+   },
+   {
+    "id": "1514799",
+    "title": "TV Puls",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/cq/cqe3aztng2yu7cskdgzy4edopfymkcps.png"
+   },
+   {
+    "id": "1456330",
+    "title": "Polsat News HD",
+    "genres": [
+     "News"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/zt/ztk3538gze5oyibpkchwo7sv64953pxr.png"
+   },
+   {
+    "id": "1456334",
+    "title": "Polsat News Polityka",
+    "genres": [
+     "News"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/r5/r5p75r3gfeyiwvzja71da4m3uqyrmyw3.png"
+   },
+   {
+    "id": "1442864",
+    "title": "Polsat News 2",
+    "genres": [
+     "News"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/kv/kvoh5p4fjfadxy3zikxwey2y999eac2z.png"
+   },
+   {
+    "id": "1456331",
+    "title": "TVN 24",
+    "genres": [
+     "News"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/4u/4uhcvbbnb7cty2aag7ami7mquqwbtkxu.png"
+   },
+   {
+    "id": "1608549",
+    "title": "Zero",
+    "genres": [
+     "Ogólny",
+     "News"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/n6/n6pqe6rh1txme7suwaqw1gtdn68fbc35.png"
+   },
+   {
+    "id": "1455827",
+    "title": "POLSAT 2 HD",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/qd/qdfwoo54pkynkp99ms8iv2bgtahhcb4a.png"
+   },
+   {
+    "id": "1456452",
+    "title": "Polsat Sport 1",
+    "genres": [
+     "Sport"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/3w/3wgybgsw4cmp7ejeqw4xbwdhp2q33nwm.png"
+   },
+   {
+    "id": "1455745",
+    "title": "Polsat Sport 2",
+    "genres": [
+     "Sport"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/kz/kzq2a8ymxkmf18379kphimsjrunx64y2.png"
+   },
+   {
+    "id": "1455832",
+    "title": "Polsat Sport 3",
+    "genres": [
+     "Sport"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/ii/iiisrh2ujjqdtodxekv9j414gnbguhqf.png"
+   },
+   {
+    "id": "1455746",
+    "title": "Polsat Sport Fight HD",
+    "genres": [
+     "Sport"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/h8/h8g2jrwudgehfvpy7wd5enqjkkk5s5im.png"
+   },
+   {
+    "id": "1531637",
+    "title": "Eurosport 3",
+    "genres": [
+     "Sport"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/83/834a6iv7cpixs4wstd9u2u48wjg4ninc.png"
+   },
+   {
+    "id": "1531642",
+    "title": "Eurosport 4",
+    "genres": [
+     "Sport"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/nz/nzfqz6yh48as33z4gjg33akbhg3iygq6.png"
+   },
+   {
+    "id": "1503925",
+    "title": "Motowizja",
+    "genres": [
+     "Sport"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/88/88qufevpdpvio28jr8iunkgcs5wegdm2.png"
+   },
+   {
+    "id": "1457778",
+    "title": "Extreme Channel",
+    "genres": [
+     "Sport"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/m4/m4z7juwkah1tg6q365xfrsybyrfkbb83.png"
+   },
+   {
+    "id": "1455413",
+    "title": "Polsat Games",
+    "genres": [
+     "Sport"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/3b/3bpekvapkmifq1arkv4fyzpfeuazgeq2.png"
+   },
+   {
+    "id": "1442744",
+    "title": "Golf Zone",
+    "genres": [
+     "Sport"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/fd/fds7f71rybjz41kufc6trfy17bm7x1af.png"
+   },
+   {
+    "id": "1563770",
+    "title": "Polsat Film 2",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/3d/3dyw7qxrjeejjz8cz3v42paawqx9pwgw.png"
+   },
+   {
+    "id": "1584225",
+    "title": "Super Polsat",
+    "genres": [
+     "Ogólny",
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/vk/vkf2v1mp82441btegrigykij4dmbhm28.png"
+   },
+   {
+    "id": "1584226",
+    "title": "TV6",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/5f/5fk15btmfwagk46geg8gpzq7ccqq7o8x.png"
+   },
+   {
+    "id": "1613925",
+    "title": "Tele5",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/4c/4c19hwhm83qruaqpf4iocogoicuif383.png"
+   },
+   {
+    "id": "1613926",
+    "title": "Polonia1",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/is/is1gyv4xgzhhop545kk61rdcmyphaknm.png"
+   },
+   {
+    "id": "1455335",
+    "title": "Cinemax HD",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/se/seb43zz7m9a5gfum7ho76d9vwysd2z4u.png"
+   },
+   {
+    "id": "1455167",
+    "title": "Cinemax 2 HD",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/yt/yt4i9vucsv62a6rdfwh2p2mm6f6jmdkx.png"
+   },
+   {
+    "id": "1455826",
+    "title": "Paramount Network HD",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/vm/vmowhizi3qg6wvf2fqbdwp768gzn2xdd.png"
+   },
+   {
+    "id": "1455830",
+    "title": "Kino Polska",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/jb/jbwqn7f89xq5ud5i3ibn24ticg3i2o6q.png"
+   },
+   {
+    "id": "1455770",
+    "title": "FILMBOX+ One",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/dk/dk5qtuxvf8eknywes6zmdmqzfgshsfc5.png"
+   },
+   {
+    "id": "1455762",
+    "title": "Warner TV",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/6f/6fo9q726285s38vto3moaijrgi5m4irf.png"
+   },
+   {
+    "id": "1563785",
+    "title": "Polsat X",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/ot/otmz2i9yf2p8f9sxog2r4bdfkcc4yq1q.png"
+   },
+   {
+    "id": "1455756",
+    "title": "AXN HD",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/pi/pi5ieg2nrdvf8x67ecz7pe22wipc78bg.png"
+   },
+   {
+    "id": "1455430",
+    "title": "AXN Black SD",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/v4/v46stkv1mk3u2ykvrur97t18y2vdhcwk.png"
+   },
+   {
+    "id": "1454629",
+    "title": "AXN White SD",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/2b/2bhiow4jczwkqm4gueeoowhnv1a7z5jy.png"
+   },
+   {
+    "id": "1454628",
+    "title": "AXN Spin HD",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/ae/aeg5iwyqqf173mkyqvczng1rbesyv4dc.png"
+   },
+   {
+    "id": "1456329",
+    "title": "BBC First",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/73/73kje15k8h3ejf14y5vw5vo5fhjr434p.png"
+   },
+   {
+    "id": "1455446",
+    "title": "AMC",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/hu/hu5txatttjckwe9j5ukxc2n4wswcooe2.png"
+   },
+   {
+    "id": "1455431",
+    "title": "13 Ulica",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/cr/cr65oxjreczcv1r3e3v6qqmqaxx7yyr1.png"
+   },
+   {
+    "id": "1455428",
+    "title": "SciFi Universal",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/tb/tbf8p1u25wo17qx3b2zswhruepsohm87.png"
+   },
+   {
+    "id": "1442745",
+    "title": "Polsat Comedy Central Extra",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/mt/mthp2cq9niqsfwsk4ab4cjoomgj3e99c.png"
+   },
+   {
+    "id": "1458960",
+    "title": "Comedy Central Polska HD",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/7w/7wc7wqs7ica9auia4ox9ro412i4bkswb.png"
+   },
+   {
+    "id": "1455822",
+    "title": "FX",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/nf/nfjvakpezj4zhuky2cy1h8eyrm7itw4r.png"
+   },
+   {
+    "id": "1455155",
+    "title": "FX Comedy",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/dw/dw8jymizccynhfuwmft9gba84pctc9o3.png"
+   },
+   {
+    "id": "1455419",
+    "title": "Epic Drama HD",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/gg/ggjak3mspdxwfaesp2yoshz2n9q3j844.png"
+   },
+   {
+    "id": "1455152",
+    "title": "Romance TV HD",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/e8/e8roy2818pisqic55ober17pgn2q48oq.png"
+   },
+   {
+    "id": "1454396",
+    "title": "Novela TV",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/19/19w9n5wbd7wdepe5ggwh1bvcx2r9mok5.png"
+   },
+   {
+    "id": "1456457",
+    "title": "Novelas+",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/uw/uw8mf93iyadtrmmght6rfo4956hoczoa.png"
+   },
+   {
+    "id": "1455415",
+    "title": "FILMBOX+ Hits",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/9p/9pqkrc4qr474nvv1teu6sfe4z888qeg9.png"
+   },
+   {
+    "id": "1454621",
+    "title": "FILMBOX+ Comedy",
+    "genres": [
+     "Familijny",
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/km/kmi54835imss24ovr8z71ys1xgvju3w4.png"
+   },
+   {
+    "id": "1454603",
+    "title": "FILMBOX+ Festival",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/42/42j7k8wiijhsj4webey9p5o9fsh9tbt4.png"
+   },
+   {
+    "id": "1455885",
+    "title": "FILMBOX+ Action",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/nm/nmgte6wx7tvjtgfgi4wqo5d642buwg2q.png"
+   },
+   {
+    "id": "1454626",
+    "title": "FILMBOX+ Emotion",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/pv/pvzg7s5wiy294k4db6aapjmbiywf4e5e.png"
+   },
+   {
+    "id": "1584222",
+    "title": "Nowa TV",
+    "genres": [
+     "Ogólny",
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/ts/ts97djc3pcj8tkopu38fofzyr33x5idr.png"
+   },
+   {
+    "id": "1455166",
+    "title": "Zoom TV",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/hh/hh5xa46if6jquba4hz8mp8keya8219ep.png"
+   },
+   {
+    "id": "1523234",
+    "title": "Puls 2",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/89/89qk43occfgdaxod151efno5wnnee8mp.png"
+   },
+   {
+    "id": "1454619",
+    "title": "Polsat Rodzina",
+    "genres": [
+     "Familijny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/ar/artswn51md4rez8ktjeixvduba75y159.png"
+   },
+   {
+    "id": "1455170",
+    "title": "NICKELODEON POLSKA",
+    "genres": [
+     "Familijny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/x1/x1dvppv75ger6izidvhvunxo2u5p4t23.png"
+   },
+   {
+    "id": "1455758",
+    "title": "NICK JR",
+    "genres": [
+     "Familijny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/m6/m6zp3grow712u1r4x6hs5zzvv9gxxoup.png"
+   },
+   {
+    "id": "1455153",
+    "title": "NickToons",
+    "genres": [
+     "Familijny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/uc/uc43f8oyow8hp4y5a2x7fejbp1sy8br8.png"
+   },
+   {
+    "id": "1457762",
+    "title": "Teen Nick",
+    "genres": [
+     "Familijny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/mj/mj4wyfw4ee4b76x7huiaz198z5bdyfxs.png"
+   },
+   {
+    "id": "1456458",
+    "title": "MiniMini+",
+    "genres": [
+     "Familijny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/m2/m2dnkdt1f657hchd1f4trrwj76q2pqkz.png"
+   },
+   {
+    "id": "1456455",
+    "title": "TeleToon+",
+    "genres": [
+     "Familijny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/gz/gzr25q7s933dggutym1pqmgbhqxhpn3p.png"
+   },
+   {
+    "id": "1455429",
+    "title": "Cartoon Network HD",
+    "genres": [
+     "Familijny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/mc/mckhg39mymbm9ccv8p2xcn1r1xk5xmd3.png"
+   },
+   {
+    "id": "1454081",
+    "title": "Da Vinci",
+    "genres": [
+     "Familijny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/ft/ft1u8tu9b4ob479o9sdk4zhmej2jxn9y.png"
+   },
+   {
+    "id": "1455412",
+    "title": "Cartoonito",
+    "genres": [
+     "Familijny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/wp/wp2n5urhv25aea89bpjsgd5u3ht1skem.png"
+   },
+   {
+    "id": "1454633",
+    "title": "BBC CBEEBIES",
+    "genres": [
+     "Familijny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/74/748cnjaxriasjvg488z2a27ids9dqspu.png"
+   },
+   {
+    "id": "1455156",
+    "title": "Disney Channel",
+    "genres": [
+     "Familijny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/s3/s3zjz3w2ac475kdub865v6dh9q3hb7fz.png"
+   },
+   {
+    "id": "1455445",
+    "title": "Disney Junior",
+    "genres": [
+     "Familijny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/p4/p4rg2t2zsxnvtnoss614agbok2oh517w.png"
+   },
+   {
+    "id": "1454617",
+    "title": "Disney XD",
+    "genres": [
+     "Familijny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/7h/7hzs2a5f24zsjbznbs8ksez2pxmhvg9x.png"
+   },
+   {
+    "id": "1456339",
+    "title": "4fun Kids",
+    "genres": [
+     "Familijny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/be/bezksr18p784ysjnshigi7zmhdb2au1r.png"
+   },
+   {
+    "id": "1454399",
+    "title": "Polsat JIM JAM",
+    "genres": [
+     "Familijny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/zy/zyz3u8563ux1rhr2zr3776w1tgdqi32i.png"
+   },
+   {
+    "id": "1563782",
+    "title": "Polsat Reality",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/mc/mc56rekws936wjk6k5s7dmw23scohrqn.png"
+   },
+   {
+    "id": "1455435",
+    "title": "CI Polsat HD",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/8b/8bvwwfemz7s3rf1ivu1h8dg1mh1z1pd7.png"
+   },
+   {
+    "id": "1617263",
+    "title": "Viasat True Crime",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/t8/t8rbnq8uy9467oketh5ufb2ngabkzdu1.png"
+   },
+   {
+    "id": "1584224",
+    "title": "Fokus TV",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/qc/qce8f1ua8oeq1zv4vxzgnqrm45zcxcpk.png"
+   },
+   {
+    "id": "1455769",
+    "title": "Polsat Viasat History HD",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/54/54fto8qo1zxnc1gdqopuerb9tw38bczw.png"
+   },
+   {
+    "id": "1455743",
+    "title": "Polsat Viasat Explore HD",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/91/912bkhehwvn48fw928mn367qft6mfeov.png"
+   },
+   {
+    "id": "1455422",
+    "title": "Polsat Viasat Nature HD",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/yt/ytouzean85j91v85dnwoxy3r22ccd5s6.png"
+   },
+   {
+    "id": "1456337",
+    "title": "Planete+",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/6k/6kuqrzt3f6rnvcbh21igg7o4chc1nos3.png"
+   },
+   {
+    "id": "1455829",
+    "title": "Discovery Channel HD",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/j2/j2psqeadzz2oyu3g6y7ftncxbf87en3d.png"
+   },
+   {
+    "id": "1455751",
+    "title": "Discovery Science HD",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/u2/u2qo77u8mvs81t8uee3x663nc78pcia7.png"
+   },
+   {
+    "id": "1457763",
+    "title": "DTX HD",
+    "genres": [
+     "Lifestyle"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/k6/k67bno9p837vken23e9g897g88eceo4y.png"
+   },
+   {
+    "id": "1454624",
+    "title": "Discovery Life HD",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/u4/u4mepmubuicghmpxakam7wh89dotaupj.png"
+   },
+   {
+    "id": "1455160",
+    "title": "ID HD",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/yh/yhwhquwtxrivszvpi5uu5h1yjvg3k3t9.png"
+   },
+   {
+    "id": "1455097",
+    "title": "Discovery Historia",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/yi/yicxend12z83s4wv47kar3dix88qqbtp.png"
+   },
+   {
+    "id": "1455823",
+    "title": "History HD",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/wk/wkomy9nfiogib618agtje1jjd8evn9nq.png"
+   },
+   {
+    "id": "1455757",
+    "title": "History2 HD",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/3b/3b2g7tufe9syxeqxntjhdn25t2j7yee1.png"
+   },
+   {
+    "id": "1454627",
+    "title": "Animal Planet HD",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/oe/oeho2tyxx4dx4p4nx2qf1ssz6nbp4xmm.png"
+   },
+   {
+    "id": "1455157",
+    "title": "Travel Channel HD",
+    "genres": [
+     "Lifestyle"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/ni/ni5fo75z19sf14d1gzpwis82c9tvs75h.png"
+   },
+   {
+    "id": "1455418",
+    "title": "BBC EARTH",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/wh/wh5o1ao56mov6nv69et3k36f771e5258.png"
+   },
+   {
+    "id": "1455444",
+    "title": "National Geographic Wild",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/aw/awajmqqq6uv2djspdupaarp9wwggzswa.png"
+   },
+   {
+    "id": "1455825",
+    "title": "National Geographic",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/j4/j44n8px2p6mj4mefa6xuo1fwf7ssfneq.png"
+   },
+   {
+    "id": "1455159",
+    "title": "Nat Geo People HD",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/a7/a7m2rq5wbxadv2ut4kbn6oec5zb33gif.png"
+   },
+   {
+    "id": "1454380",
+    "title": "Water Planet",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/qc/qcurss1e5su9ywp5gjkf1moa1w71qubg.png"
+   },
+   {
+    "id": "1455163",
+    "title": "TVN Style",
+    "genres": [
+     "Lifestyle"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/nk/nk1de8gcdewzdj8gsz71yuhds32bbxy7.png"
+   },
+   {
+    "id": "1455833",
+    "title": "TVN Turbo",
+    "genres": [
+     "Lifestyle"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/7a/7a9cx6e65hgac9jg9eoe7ihpa6atovz2.png"
+   },
+   {
+    "id": "1455447",
+    "title": "TLC HD",
+    "genres": [
+     "Lifestyle"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/j2/j2unn1dht87h4oxqy87tn2wfhabpsxtm.png"
+   },
+   {
+    "id": "1455169",
+    "title": "Food Network HD",
+    "genres": [
+     "Lifestyle"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/6g/6g3cj6j7vuvtngwuo74nvu3cb7jj3npb.png"
+   },
+   {
+    "id": "1456322",
+    "title": "Canal+ Kuchnia",
+    "genres": [
+     "Lifestyle",
+     "Kulinaria"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/de/de6tuc55nhvnr4w3mxp9duofjcrichyc.png"
+   },
+   {
+    "id": "1454632",
+    "title": "BBC Lifestyle HD",
+    "genres": [
+     "Lifestyle"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/8w/8wtrxzjx3n43vkvweuphhtnmbwcev76c.png"
+   },
+   {
+    "id": "1454604",
+    "title": "E!",
+    "genres": [
+     "Rozrywka",
+     "Lifestyle"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/sg/sgyeo9m29v3711s8uxpkdrmzy4jtph9j.png"
+   },
+   {
+    "id": "1456326",
+    "title": "Canal+ Domo",
+    "genres": [
+     "Lifestyle"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/z9/z9zfcyqk24pzxd5nfmmfn5vxo7eps4k7.png"
+   },
+   {
+    "id": "1455766",
+    "title": "Polsat Play HD",
+    "genres": [
+     "Lifestyle"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/fj/fjieanycnwktokjjpmtaym7b2m8ynffg.png"
+   },
+   {
+    "id": "1455434",
+    "title": "HG TV",
+    "genres": [
+     "Lifestyle"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/i1/i1di574uuesmykft6c6oab6h16gn619h.png"
+   },
+   {
+    "id": "1454368",
+    "title": "MTV POLSKA",
+    "genres": [
+     "Muzyczny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/1j/1jwbxqfoc1s4cgrr1yb2vrzofpux4mzs.png"
+   },
+   {
+    "id": "1455427",
+    "title": "BBC BRIT",
+    "genres": [
+     "Rozrywka",
+     "Lifestyle"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/2x/2x2f7dhj35us6zfanetxdaed3rrvi87b.png"
+   },
+   {
+    "id": "1454631",
+    "title": "Eska TV",
+    "genres": [
+     "Muzyczny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/te/tem6op9wuo3uq368ge482ftq9bz6sfs4.png"
+   },
+   {
+    "id": "1454616",
+    "title": "Polsat Music HD",
+    "genres": [
+     "Muzyczny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/47/47pkrg42xd3eeyzr89izit6skcg38boi.png"
+   },
+   {
+    "id": "1454401",
+    "title": "VOX MUSIC TV",
+    "genres": [
+     "Muzyczny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/en/ensccikxvpke4gtw4vjzg87b3y9qxric.png"
+   },
+   {
+    "id": "1454602",
+    "title": "POLO TV",
+    "genres": [
+     "Muzyczny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/9o/9o932hj6r3xgwbinrh4kvp9dk42xaka5.png"
+   },
+   {
+    "id": "1454605",
+    "title": "DISCO POLO MUSIC",
+    "genres": [
+     "Muzyczny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/p2/p2o7yykvptuhyt1rxg1gk7x9h59p34qj.png"
+   },
+   {
+    "id": "1454078",
+    "title": "4Fun TV",
+    "genres": [
+     "Muzyczny",
+     "Rozrywka"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/6c/6csb55hpgcyxjstejicd25owo22pyymv.png"
+   },
+   {
+    "id": "1457771",
+    "title": "ESKA TV EXTRA",
+    "genres": [
+     "Rozrywka",
+     "Muzyczny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/gd/gdvdj4b7bgqcijg7gjc8k4su3pa44485.png"
+   },
+   {
+    "id": "1454062",
+    "title": "4fun Dance",
+    "genres": [
+     "Muzyczny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/tw/twxn6i7k34cacae23x2eckbvy9ouhcwz.png"
+   },
+   {
+    "id": "1456459",
+    "title": "ESKA ROCK TV",
+    "genres": [
+     "Muzyczny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/wk/wk1doib8p2fmpaes4gqfm7ip19v43f3r.png"
+   },
+   {
+    "id": "1455416",
+    "title": "Kino Polska Muzyka",
+    "genres": [
+     "Muzyczny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/rt/rt91hq2u1n983p2uw9zgt7deyck1x3kt.png"
+   },
+   {
+    "id": "1454064",
+    "title": "TV Republika",
+    "genres": [
+     "News"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/8k/8kx2ue56x4jj9536pz83xiq7j11xyda6.png"
+   },
+   {
+    "id": "1454634",
+    "title": "WP PL",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/aq/aq778y11i59qhzhdjxdi3wwq5n7t5yme.png"
+   },
+   {
+    "id": "1454414",
+    "title": "wPolsce24",
+    "genres": [
+     "News"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/c2/c2vb29xetrf43qfbfmdamyu212btnqyt.png"
+   },
+   {
+    "id": "1614435",
+    "title": "Newsmax TV",
+    "genres": [
+     "News"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/9x/9xj3wj1sekz1m8wa7fh44bdbkj374n26.png"
+   },
+   {
+    "id": "1565230",
+    "title": "TVP3 Białystok",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/xz/xzx91jbchn67k9o4w1346xxm5zwc3djy.png"
+   },
+   {
+    "id": "1565231",
+    "title": "TVP3 Bydgoszcz",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/y4/y4sz6ege121451xjf9uskqnk616qv8rh.png"
+   },
+   {
+    "id": "1565232",
+    "title": "TVP3 Gdańsk",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/gt/gtps3hnu6e8k5meeomr9y2md7hfc3swo.png"
+   },
+   {
+    "id": "1565233",
+    "title": "TVP3 Gorzów Wielkopolski",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/5z/5zk4s1sk1mo9n8v5punpq1j69nxj1a1x.png"
+   },
+   {
+    "id": "1565234",
+    "title": "TVP3 Katowice",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/k6/k68u4psv96c7bd145r6wj8im335mci4s.png"
+   },
+   {
+    "id": "1565235",
+    "title": "TVP3 Kielce",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/ck/ckyhczte5gkxx6uc5qat5wu1fbc3h6ji.png"
+   },
+   {
+    "id": "1565237",
+    "title": "TVP3 Kraków",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/ka/ka4soi28p1xvfhvxwvnofom177uvo2k5.png"
+   },
+   {
+    "id": "1565238",
+    "title": "TVP3 Lublin",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/k6/k6usreua25x8q3did49pzmwduzkc1e5g.png"
+   },
+   {
+    "id": "1565239",
+    "title": "TVP3 Łódź",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/3b/3baimvw7orjd5dvgv23si3p1bg76n3t6.png"
+   },
+   {
+    "id": "1565240",
+    "title": "TVP3 Olsztyn",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/re/re5v4xh1z6nqhoadqgx24y6ktgvbp1me.png"
+   },
+   {
+    "id": "1565241",
+    "title": "TVP3 Opole",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/6g/6gc5gmqim9ju4wytpp1srnpq4bndyzuq.png"
+   },
+   {
+    "id": "1565242",
+    "title": "TVP3 Poznań",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/zn/znmjqo26mgqgxnwi5rxzfqnxhoe3w7px.png"
+   },
+   {
+    "id": "1565243",
+    "title": "TVP3 Rzeszów",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/hi/hiezyb3nua98u32hzh2gtnqc2v4dsy4s.png"
+   },
+   {
+    "id": "1565244",
+    "title": "TVP3 Szczecin",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/9m/9mjd395r3b9chya1ge54w2v728vhsaxd.png"
+   },
+   {
+    "id": "1565245",
+    "title": "TVP3 Wrocław",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/8n/8n1wzqvtpwrnkqfxgdn6hi7oxu2sz8ef.png"
+   },
+   {
+    "id": "1613927",
+    "title": "DlaCiebie.TV",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/du/dug2a5wkmrc1z82ibjdrnv1vd84ros1z.png"
+   },
+   {
+    "id": "1613928",
+    "title": "Lubelska.TV",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/n3/n3d9qg4ty59fh9mnmhrovsjt6mtz8qzm.png"
+   },
+   {
+    "id": "1613930",
+    "title": "Telewizja Kłodzka",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/jj/jj1bcp315j3tktuhh96g614wq5r9icr9.png"
+   },
+   {
+    "id": "1613932",
+    "title": "TV Regionalna.pl",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/5f/5fco4ipegivzjp1ph5gfoqsd2mexj1tu.png"
+   },
+   {
+    "id": "1613934",
+    "title": "TVT",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/7y/7y36pkv85bdses53cn66i6yb6cxp45qp.png"
+   },
+   {
+    "id": "1454058",
+    "title": "TV Okazje",
+    "genres": [
+     "Lifestyle"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/2p/2piu9g15o13wiwrex5d14fk8w5d6tuxa.png"
+   },
+   {
+    "id": "1580648",
+    "title": "Mango Telezakupy",
+    "genres": [
+     "Lifestyle"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/jk/jk85ynftiqqnjew6ugcfix9ryoc4xhhk.png"
+   }
+  ],
+  "katalog": [
+   {
+    "id": "1445662",
+    "title": "Polsat",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/hc/hct6189rze515yd6cssw6j16p92dihaz.png"
+   },
+   {
+    "id": "1443260",
+    "title": "TV4",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/k9/k9wbdea5gqzpa7vx14nhf4idrh2ej4ya.png"
+   },
+   {
+    "id": "1456330",
+    "title": "Polsat News HD",
+    "genres": [
+     "News"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/zt/ztk3538gze5oyibpkchwo7sv64953pxr.png"
+   },
+   {
+    "id": "1456334",
+    "title": "Polsat News Polityka",
+    "genres": [
+     "News"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/r5/r5p75r3gfeyiwvzja71da4m3uqyrmyw3.png"
+   },
+   {
+    "id": "1442864",
+    "title": "Polsat News 2",
+    "genres": [
+     "News"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/kv/kvoh5p4fjfadxy3zikxwey2y999eac2z.png"
+   },
+   {
+    "id": "1456331",
+    "title": "TVN 24",
+    "genres": [
+     "News"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/4u/4uhcvbbnb7cty2aag7ami7mquqwbtkxu.png"
+   },
+   {
+    "id": "1608549",
+    "title": "Zero",
+    "genres": [
+     "Ogólny",
+     "News"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/n6/n6pqe6rh1txme7suwaqw1gtdn68fbc35.png"
+   },
+   {
+    "id": "1455827",
+    "title": "POLSAT 2 HD",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/qd/qdfwoo54pkynkp99ms8iv2bgtahhcb4a.png"
+   },
+   {
+    "id": "1456452",
+    "title": "Polsat Sport 1",
+    "genres": [
+     "Sport"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/3w/3wgybgsw4cmp7ejeqw4xbwdhp2q33nwm.png"
+   },
+   {
+    "id": "1455745",
+    "title": "Polsat Sport 2",
+    "genres": [
+     "Sport"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/kz/kzq2a8ymxkmf18379kphimsjrunx64y2.png"
+   },
+   {
+    "id": "1455832",
+    "title": "Polsat Sport 3",
+    "genres": [
+     "Sport"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/ii/iiisrh2ujjqdtodxekv9j414gnbguhqf.png"
+   },
+   {
+    "id": "1455746",
+    "title": "Polsat Sport Fight HD",
+    "genres": [
+     "Sport"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/h8/h8g2jrwudgehfvpy7wd5enqjkkk5s5im.png"
+   },
+   {
+    "id": "1531637",
+    "title": "Eurosport 3",
+    "genres": [
+     "Sport"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/83/834a6iv7cpixs4wstd9u2u48wjg4ninc.png"
+   },
+   {
+    "id": "1531642",
+    "title": "Eurosport 4",
+    "genres": [
+     "Sport"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/nz/nzfqz6yh48as33z4gjg33akbhg3iygq6.png"
+   },
+   {
+    "id": "1503925",
+    "title": "Motowizja",
+    "genres": [
+     "Sport"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/88/88qufevpdpvio28jr8iunkgcs5wegdm2.png"
+   },
+   {
+    "id": "1457778",
+    "title": "Extreme Channel",
+    "genres": [
+     "Sport"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/m4/m4z7juwkah1tg6q365xfrsybyrfkbb83.png"
+   },
+   {
+    "id": "1455413",
+    "title": "Polsat Games",
+    "genres": [
+     "Sport"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/3b/3bpekvapkmifq1arkv4fyzpfeuazgeq2.png"
+   },
+   {
+    "id": "1442744",
+    "title": "Golf Zone",
+    "genres": [
+     "Sport"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/fd/fds7f71rybjz41kufc6trfy17bm7x1af.png"
+   },
+   {
+    "id": "1563770",
+    "title": "Polsat Film 2",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/3d/3dyw7qxrjeejjz8cz3v42paawqx9pwgw.png"
+   },
+   {
+    "id": "1584225",
+    "title": "Super Polsat",
+    "genres": [
+     "Ogólny",
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/vk/vkf2v1mp82441btegrigykij4dmbhm28.png"
+   },
+   {
+    "id": "1584226",
+    "title": "TV6",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/5f/5fk15btmfwagk46geg8gpzq7ccqq7o8x.png"
+   },
+   {
+    "id": "1455335",
+    "title": "Cinemax HD",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/se/seb43zz7m9a5gfum7ho76d9vwysd2z4u.png"
+   },
+   {
+    "id": "1455167",
+    "title": "Cinemax 2 HD",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/yt/yt4i9vucsv62a6rdfwh2p2mm6f6jmdkx.png"
+   },
+   {
+    "id": "1455826",
+    "title": "Paramount Network HD",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/vm/vmowhizi3qg6wvf2fqbdwp768gzn2xdd.png"
+   },
+   {
+    "id": "1455830",
+    "title": "Kino Polska",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/jb/jbwqn7f89xq5ud5i3ibn24ticg3i2o6q.png"
+   },
+   {
+    "id": "1455770",
+    "title": "FILMBOX+ One",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/dk/dk5qtuxvf8eknywes6zmdmqzfgshsfc5.png"
+   },
+   {
+    "id": "1455762",
+    "title": "Warner TV",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/6f/6fo9q726285s38vto3moaijrgi5m4irf.png"
+   },
+   {
+    "id": "1563785",
+    "title": "Polsat X",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/ot/otmz2i9yf2p8f9sxog2r4bdfkcc4yq1q.png"
+   },
+   {
+    "id": "1455756",
+    "title": "AXN HD",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/pi/pi5ieg2nrdvf8x67ecz7pe22wipc78bg.png"
+   },
+   {
+    "id": "1455430",
+    "title": "AXN Black SD",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/v4/v46stkv1mk3u2ykvrur97t18y2vdhcwk.png"
+   },
+   {
+    "id": "1454629",
+    "title": "AXN White SD",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/2b/2bhiow4jczwkqm4gueeoowhnv1a7z5jy.png"
+   },
+   {
+    "id": "1454628",
+    "title": "AXN Spin HD",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/ae/aeg5iwyqqf173mkyqvczng1rbesyv4dc.png"
+   },
+   {
+    "id": "1456329",
+    "title": "BBC First",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/73/73kje15k8h3ejf14y5vw5vo5fhjr434p.png"
+   },
+   {
+    "id": "1455446",
+    "title": "AMC",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/hu/hu5txatttjckwe9j5ukxc2n4wswcooe2.png"
+   },
+   {
+    "id": "1455431",
+    "title": "13 Ulica",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/cr/cr65oxjreczcv1r3e3v6qqmqaxx7yyr1.png"
+   },
+   {
+    "id": "1455428",
+    "title": "SciFi Universal",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/tb/tbf8p1u25wo17qx3b2zswhruepsohm87.png"
+   },
+   {
+    "id": "1442745",
+    "title": "Polsat Comedy Central Extra",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/mt/mthp2cq9niqsfwsk4ab4cjoomgj3e99c.png"
+   },
+   {
+    "id": "1458960",
+    "title": "Comedy Central Polska HD",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/7w/7wc7wqs7ica9auia4ox9ro412i4bkswb.png"
+   },
+   {
+    "id": "1455822",
+    "title": "FX",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/nf/nfjvakpezj4zhuky2cy1h8eyrm7itw4r.png"
+   },
+   {
+    "id": "1455155",
+    "title": "FX Comedy",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/dw/dw8jymizccynhfuwmft9gba84pctc9o3.png"
+   },
+   {
+    "id": "1455419",
+    "title": "Epic Drama HD",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/gg/ggjak3mspdxwfaesp2yoshz2n9q3j844.png"
+   },
+   {
+    "id": "1455152",
+    "title": "Romance TV HD",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/e8/e8roy2818pisqic55ober17pgn2q48oq.png"
+   },
+   {
+    "id": "1454396",
+    "title": "Novela TV",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/19/19w9n5wbd7wdepe5ggwh1bvcx2r9mok5.png"
+   },
+   {
+    "id": "1456457",
+    "title": "Novelas+",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/uw/uw8mf93iyadtrmmght6rfo4956hoczoa.png"
+   },
+   {
+    "id": "1455415",
+    "title": "FILMBOX+ Hits",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/9p/9pqkrc4qr474nvv1teu6sfe4z888qeg9.png"
+   },
+   {
+    "id": "1454621",
+    "title": "FILMBOX+ Comedy",
+    "genres": [
+     "Familijny",
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/km/kmi54835imss24ovr8z71ys1xgvju3w4.png"
+   },
+   {
+    "id": "1454603",
+    "title": "FILMBOX+ Festival",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/42/42j7k8wiijhsj4webey9p5o9fsh9tbt4.png"
+   },
+   {
+    "id": "1455885",
+    "title": "FILMBOX+ Action",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/nm/nmgte6wx7tvjtgfgi4wqo5d642buwg2q.png"
+   },
+   {
+    "id": "1454626",
+    "title": "FILMBOX+ Emotion",
+    "genres": [
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/pv/pvzg7s5wiy294k4db6aapjmbiywf4e5e.png"
+   },
+   {
+    "id": "1584222",
+    "title": "Nowa TV",
+    "genres": [
+     "Ogólny",
+     "Filmy i seriale"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/ts/ts97djc3pcj8tkopu38fofzyr33x5idr.png"
+   },
+   {
+    "id": "1455166",
+    "title": "Zoom TV",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/hh/hh5xa46if6jquba4hz8mp8keya8219ep.png"
+   },
+   {
+    "id": "1454619",
+    "title": "Polsat Rodzina",
+    "genres": [
+     "Familijny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/ar/artswn51md4rez8ktjeixvduba75y159.png"
+   },
+   {
+    "id": "1455170",
+    "title": "NICKELODEON POLSKA",
+    "genres": [
+     "Familijny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/x1/x1dvppv75ger6izidvhvunxo2u5p4t23.png"
+   },
+   {
+    "id": "1455758",
+    "title": "NICK JR",
+    "genres": [
+     "Familijny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/m6/m6zp3grow712u1r4x6hs5zzvv9gxxoup.png"
+   },
+   {
+    "id": "1455153",
+    "title": "NickToons",
+    "genres": [
+     "Familijny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/uc/uc43f8oyow8hp4y5a2x7fejbp1sy8br8.png"
+   },
+   {
+    "id": "1457762",
+    "title": "Teen Nick",
+    "genres": [
+     "Familijny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/mj/mj4wyfw4ee4b76x7huiaz198z5bdyfxs.png"
+   },
+   {
+    "id": "1456458",
+    "title": "MiniMini+",
+    "genres": [
+     "Familijny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/m2/m2dnkdt1f657hchd1f4trrwj76q2pqkz.png"
+   },
+   {
+    "id": "1456455",
+    "title": "TeleToon+",
+    "genres": [
+     "Familijny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/gz/gzr25q7s933dggutym1pqmgbhqxhpn3p.png"
+   },
+   {
+    "id": "1455429",
+    "title": "Cartoon Network HD",
+    "genres": [
+     "Familijny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/mc/mckhg39mymbm9ccv8p2xcn1r1xk5xmd3.png"
+   },
+   {
+    "id": "1454081",
+    "title": "Da Vinci",
+    "genres": [
+     "Familijny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/ft/ft1u8tu9b4ob479o9sdk4zhmej2jxn9y.png"
+   },
+   {
+    "id": "1455412",
+    "title": "Cartoonito",
+    "genres": [
+     "Familijny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/wp/wp2n5urhv25aea89bpjsgd5u3ht1skem.png"
+   },
+   {
+    "id": "1454633",
+    "title": "BBC CBEEBIES",
+    "genres": [
+     "Familijny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/74/748cnjaxriasjvg488z2a27ids9dqspu.png"
+   },
+   {
+    "id": "1455156",
+    "title": "Disney Channel",
+    "genres": [
+     "Familijny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/s3/s3zjz3w2ac475kdub865v6dh9q3hb7fz.png"
+   },
+   {
+    "id": "1455445",
+    "title": "Disney Junior",
+    "genres": [
+     "Familijny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/p4/p4rg2t2zsxnvtnoss614agbok2oh517w.png"
+   },
+   {
+    "id": "1454617",
+    "title": "Disney XD",
+    "genres": [
+     "Familijny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/7h/7hzs2a5f24zsjbznbs8ksez2pxmhvg9x.png"
+   },
+   {
+    "id": "1456339",
+    "title": "4fun Kids",
+    "genres": [
+     "Familijny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/be/bezksr18p784ysjnshigi7zmhdb2au1r.png"
+   },
+   {
+    "id": "1454399",
+    "title": "Polsat JIM JAM",
+    "genres": [
+     "Familijny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/zy/zyz3u8563ux1rhr2zr3776w1tgdqi32i.png"
+   },
+   {
+    "id": "1563782",
+    "title": "Polsat Reality",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/mc/mc56rekws936wjk6k5s7dmw23scohrqn.png"
+   },
+   {
+    "id": "1455435",
+    "title": "CI Polsat HD",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/8b/8bvwwfemz7s3rf1ivu1h8dg1mh1z1pd7.png"
+   },
+   {
+    "id": "1617263",
+    "title": "Viasat True Crime",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/t8/t8rbnq8uy9467oketh5ufb2ngabkzdu1.png"
+   },
+   {
+    "id": "1584224",
+    "title": "Fokus TV",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/qc/qce8f1ua8oeq1zv4vxzgnqrm45zcxcpk.png"
+   },
+   {
+    "id": "1455769",
+    "title": "Polsat Viasat History HD",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/54/54fto8qo1zxnc1gdqopuerb9tw38bczw.png"
+   },
+   {
+    "id": "1455743",
+    "title": "Polsat Viasat Explore HD",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/91/912bkhehwvn48fw928mn367qft6mfeov.png"
+   },
+   {
+    "id": "1455422",
+    "title": "Polsat Viasat Nature HD",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/yt/ytouzean85j91v85dnwoxy3r22ccd5s6.png"
+   },
+   {
+    "id": "1456337",
+    "title": "Planete+",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/6k/6kuqrzt3f6rnvcbh21igg7o4chc1nos3.png"
+   },
+   {
+    "id": "1455829",
+    "title": "Discovery Channel HD",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/j2/j2psqeadzz2oyu3g6y7ftncxbf87en3d.png"
+   },
+   {
+    "id": "1455751",
+    "title": "Discovery Science HD",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/u2/u2qo77u8mvs81t8uee3x663nc78pcia7.png"
+   },
+   {
+    "id": "1457763",
+    "title": "DTX HD",
+    "genres": [
+     "Lifestyle"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/k6/k67bno9p837vken23e9g897g88eceo4y.png"
+   },
+   {
+    "id": "1454624",
+    "title": "Discovery Life HD",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/u4/u4mepmubuicghmpxakam7wh89dotaupj.png"
+   },
+   {
+    "id": "1455160",
+    "title": "ID HD",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/yh/yhwhquwtxrivszvpi5uu5h1yjvg3k3t9.png"
+   },
+   {
+    "id": "1455097",
+    "title": "Discovery Historia",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/yi/yicxend12z83s4wv47kar3dix88qqbtp.png"
+   },
+   {
+    "id": "1455823",
+    "title": "History HD",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/wk/wkomy9nfiogib618agtje1jjd8evn9nq.png"
+   },
+   {
+    "id": "1455757",
+    "title": "History2 HD",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/3b/3b2g7tufe9syxeqxntjhdn25t2j7yee1.png"
+   },
+   {
+    "id": "1454627",
+    "title": "Animal Planet HD",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/oe/oeho2tyxx4dx4p4nx2qf1ssz6nbp4xmm.png"
+   },
+   {
+    "id": "1455157",
+    "title": "Travel Channel HD",
+    "genres": [
+     "Lifestyle"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/ni/ni5fo75z19sf14d1gzpwis82c9tvs75h.png"
+   },
+   {
+    "id": "1455418",
+    "title": "BBC EARTH",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/wh/wh5o1ao56mov6nv69et3k36f771e5258.png"
+   },
+   {
+    "id": "1455444",
+    "title": "National Geographic Wild",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/aw/awajmqqq6uv2djspdupaarp9wwggzswa.png"
+   },
+   {
+    "id": "1455825",
+    "title": "National Geographic",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/j4/j44n8px2p6mj4mefa6xuo1fwf7ssfneq.png"
+   },
+   {
+    "id": "1455159",
+    "title": "Nat Geo People HD",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/a7/a7m2rq5wbxadv2ut4kbn6oec5zb33gif.png"
+   },
+   {
+    "id": "1454380",
+    "title": "Water Planet",
+    "genres": [
+     "Dokument"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/qc/qcurss1e5su9ywp5gjkf1moa1w71qubg.png"
+   },
+   {
+    "id": "1455163",
+    "title": "TVN Style",
+    "genres": [
+     "Lifestyle"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/nk/nk1de8gcdewzdj8gsz71yuhds32bbxy7.png"
+   },
+   {
+    "id": "1455833",
+    "title": "TVN Turbo",
+    "genres": [
+     "Lifestyle"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/7a/7a9cx6e65hgac9jg9eoe7ihpa6atovz2.png"
+   },
+   {
+    "id": "1455447",
+    "title": "TLC HD",
+    "genres": [
+     "Lifestyle"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/j2/j2unn1dht87h4oxqy87tn2wfhabpsxtm.png"
+   },
+   {
+    "id": "1455169",
+    "title": "Food Network HD",
+    "genres": [
+     "Lifestyle"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/6g/6g3cj6j7vuvtngwuo74nvu3cb7jj3npb.png"
+   },
+   {
+    "id": "1456322",
+    "title": "Canal+ Kuchnia",
+    "genres": [
+     "Lifestyle",
+     "Kulinaria"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/de/de6tuc55nhvnr4w3mxp9duofjcrichyc.png"
+   },
+   {
+    "id": "1454632",
+    "title": "BBC Lifestyle HD",
+    "genres": [
+     "Lifestyle"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/8w/8wtrxzjx3n43vkvweuphhtnmbwcev76c.png"
+   },
+   {
+    "id": "1454604",
+    "title": "E!",
+    "genres": [
+     "Rozrywka",
+     "Lifestyle"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/sg/sgyeo9m29v3711s8uxpkdrmzy4jtph9j.png"
+   },
+   {
+    "id": "1456326",
+    "title": "Canal+ Domo",
+    "genres": [
+     "Lifestyle"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/z9/z9zfcyqk24pzxd5nfmmfn5vxo7eps4k7.png"
+   },
+   {
+    "id": "1455766",
+    "title": "Polsat Play HD",
+    "genres": [
+     "Lifestyle"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/fj/fjieanycnwktokjjpmtaym7b2m8ynffg.png"
+   },
+   {
+    "id": "1455434",
+    "title": "HG TV",
+    "genres": [
+     "Lifestyle"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/i1/i1di574uuesmykft6c6oab6h16gn619h.png"
+   },
+   {
+    "id": "1454368",
+    "title": "MTV POLSKA",
+    "genres": [
+     "Muzyczny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/1j/1jwbxqfoc1s4cgrr1yb2vrzofpux4mzs.png"
+   },
+   {
+    "id": "1455427",
+    "title": "BBC BRIT",
+    "genres": [
+     "Rozrywka",
+     "Lifestyle"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/2x/2x2f7dhj35us6zfanetxdaed3rrvi87b.png"
+   },
+   {
+    "id": "1454631",
+    "title": "Eska TV",
+    "genres": [
+     "Muzyczny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/te/tem6op9wuo3uq368ge482ftq9bz6sfs4.png"
+   },
+   {
+    "id": "1454616",
+    "title": "Polsat Music HD",
+    "genres": [
+     "Muzyczny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/47/47pkrg42xd3eeyzr89izit6skcg38boi.png"
+   },
+   {
+    "id": "1454401",
+    "title": "VOX MUSIC TV",
+    "genres": [
+     "Muzyczny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/en/ensccikxvpke4gtw4vjzg87b3y9qxric.png"
+   },
+   {
+    "id": "1454602",
+    "title": "POLO TV",
+    "genres": [
+     "Muzyczny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/9o/9o932hj6r3xgwbinrh4kvp9dk42xaka5.png"
+   },
+   {
+    "id": "1454605",
+    "title": "DISCO POLO MUSIC",
+    "genres": [
+     "Muzyczny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/p2/p2o7yykvptuhyt1rxg1gk7x9h59p34qj.png"
+   },
+   {
+    "id": "1454078",
+    "title": "4Fun TV",
+    "genres": [
+     "Muzyczny",
+     "Rozrywka"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/6c/6csb55hpgcyxjstejicd25owo22pyymv.png"
+   },
+   {
+    "id": "1457771",
+    "title": "ESKA TV EXTRA",
+    "genres": [
+     "Rozrywka",
+     "Muzyczny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/gd/gdvdj4b7bgqcijg7gjc8k4su3pa44485.png"
+   },
+   {
+    "id": "1454062",
+    "title": "4fun Dance",
+    "genres": [
+     "Muzyczny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/tw/twxn6i7k34cacae23x2eckbvy9ouhcwz.png"
+   },
+   {
+    "id": "1456459",
+    "title": "ESKA ROCK TV",
+    "genres": [
+     "Muzyczny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/wk/wk1doib8p2fmpaes4gqfm7ip19v43f3r.png"
+   },
+   {
+    "id": "1455416",
+    "title": "Kino Polska Muzyka",
+    "genres": [
+     "Muzyczny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/rt/rt91hq2u1n983p2uw9zgt7deyck1x3kt.png"
+   },
+   {
+    "id": "1454064",
+    "title": "TV Republika",
+    "genres": [
+     "News"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/8k/8kx2ue56x4jj9536pz83xiq7j11xyda6.png"
+   },
+   {
+    "id": "1454634",
+    "title": "WP PL",
+    "genres": [
+     "Ogólny"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/aq/aq778y11i59qhzhdjxdi3wwq5n7t5yme.png"
+   },
+   {
+    "id": "1454414",
+    "title": "wPolsce24",
+    "genres": [
+     "News"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/c2/c2vb29xetrf43qfbfmdamyu212btnqyt.png"
+   },
+   {
+    "id": "1614435",
+    "title": "Newsmax TV",
+    "genres": [
+     "News"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/9x/9xj3wj1sekz1m8wa7fh44bdbkj374n26.png"
+   },
+   {
+    "id": "1454058",
+    "title": "TV Okazje",
+    "genres": [
+     "Lifestyle"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/2p/2piu9g15o13wiwrex5d14fk8w5d6tuxa.png"
+   },
+   {
+    "id": "1580648",
+    "title": "Mango Telezakupy",
+    "genres": [
+     "Lifestyle"
+    ],
+    "logo": "https://ipla.pluscdn.pl/p/cms_thumbnails/jk/jk85ynftiqqnjew6ugcfix9ryoc4xhhk.png"
+   }
+  ]
+ }
+}
