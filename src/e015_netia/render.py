@@ -106,13 +106,12 @@ def local_time(value: datetime) -> str:
     return value.astimezone(WARSAW).strftime("%H:%M")
 
 
-def render_program(program: Program, *, archive: bool = False) -> str:
+def render_program(program: Program, *, archive: bool = False, day: date | None = None) -> str:
     start = program.start.astimezone(WARSAW)
     end = program.end.astimezone(WARSAW)
-    start_minutes = start.hour * 60 + start.minute
-    end_minutes = end.hour * 60 + end.minute
-    if end.date() > start.date():
-        end_minutes += 24 * 60
+    day = day or start.date()
+    start_minutes = (start.date() - day).days * 1440 + start.hour * 60 + start.minute
+    end_minutes = (end.date() - day).days * 1440 + end.hour * 60 + end.minute
     end_minutes = max(end_minutes, start_minutes + 1)
     minutes = max(1, round((program.end - program.start).total_seconds() / 60))
     badges = []
@@ -144,7 +143,7 @@ def render_program(program: Program, *, archive: bool = False) -> str:
     )
 
 
-def render_channel(channel: Channel, programs: list[Program], *, archive: bool = False) -> str:
+def render_channel(channel: Channel, programs: list[Program], *, archive: bool = False, day: date | None = None) -> str:
     _, group_label = channel_group(channel)
     logo = (
         f'<img src="{esc(channel.logo)}" alt="" loading="lazy" referrerpolicy="no-referrer">'
@@ -154,7 +153,7 @@ def render_channel(channel: Channel, programs: list[Program], *, archive: bool =
     genres = ", ".join(channel.genres) if channel.genres else group_label
     search = polish_key(f"{channel.title} {genres}")
     if programs:
-        programs_html = "".join(render_program(program, archive=archive) for program in programs)
+        programs_html = "".join(render_program(program, archive=archive, day=day) for program in programs)
     else:
         programs_html = '<div class="empty-program">Brak danych ramówki dla tego kanału.</div>'
 
@@ -208,7 +207,9 @@ def render_day(
         )
         for channel in channels:
             parts.append(
-                render_channel(channel, epg_for_day.get(channel.id) or [], archive=archive)
+                render_channel(
+                    channel, epg_for_day.get(channel.id) or [], archive=archive, day=day
+                )
             )
         parts.append("</div></section>")
     if archive and len(parts) == 1:
@@ -223,8 +224,10 @@ CSS = r"""
 """
 
 JS = r"""
-let activeGroup='all';
-let activeTimeRange='all';
+let activeGroup=document.querySelector('[data-group-button="filmy"]')?'filmy':'all';
+const warsawHour=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Warsaw',hour:'numeric',hourCycle:'h23'});
+const hour=Number(warsawHour.format(new Date()));
+let activeTimeRange=hour<6?'night':hour<12?'morning':hour<18?'afternoon':'evening';
 const TIME_RANGES={morning:[360,720],afternoon:[720,1080],evening:[1080,1440],night:[0,360]};
 function matchesTime(program){
   if(activeTimeRange==='all')return true;
@@ -282,7 +285,12 @@ searchInput.addEventListener('input',()=>{
   clearTimeout(searchTimer);
   searchTimer=setTimeout(()=>{window.__programQuery=normalizeText(searchInput.value);applyFilters()},100);
 });
-refreshCurrent();setInterval(refreshCurrent,60000);
+document.querySelectorAll('[data-group-button]').forEach(button=>button.classList.toggle('active',button.dataset.groupButton===activeGroup));
+document.querySelectorAll('[data-time-button]').forEach(button=>button.classList.toggle('active',button.dataset.timeButton===activeTimeRange));
+applyFilters();
+refreshCurrent();
+setInterval(refreshCurrent,60000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshCurrent()});
 """
 
 
